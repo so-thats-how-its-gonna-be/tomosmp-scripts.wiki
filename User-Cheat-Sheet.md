@@ -10,3 +10,10 @@
 * `Smither's Index`
     * A book containing all the new recipes.
     * Created in a smithing table by upgrading a `book` with `redstone dust`.
+
+# Drop Fixes
+
+With Terralith, it can be annoying how some there can be some more uncommon blocks that can clog your inventory. I have made it so that some blocks will drop different items than normal.
+
+* Stone Slab **->** ~~Stone Slab~~ Cobblestone
+

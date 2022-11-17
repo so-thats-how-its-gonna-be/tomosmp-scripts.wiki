@@ -1,4 +1,4 @@
-### List of commands for admins
+**List of commands for admins**
 
 # Custom commands
 

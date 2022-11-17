@@ -13,7 +13,7 @@
 
 # Drop Fixes
 
-With Terralith, it can be annoying how some there can be some more uncommon blocks that can clog your inventory. I have made it so that some blocks will drop different items than normal.
+With Terralith, it can be annoying how there can be some uncommon blocks in the world that might clog your inventory. To circumvent this, I have made it so that some blocks will drop different items than normal.
 
 * Stone Slab **->** ~~Stone Slab~~ Cobblestone
 

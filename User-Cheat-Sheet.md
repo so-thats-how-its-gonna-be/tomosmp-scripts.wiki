@@ -1,6 +1,4 @@
-**List of commands for players**
-
-# Custom commands
+# Commands
 
 * `/ah`
     * Auction House where you can buy items from others virtually.

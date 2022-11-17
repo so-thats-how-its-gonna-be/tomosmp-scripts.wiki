@@ -7,6 +7,8 @@
     * Valid features are listed in the tab complete for the command, or alternatively found in `admin.dsc`.
 * `/togglefeature quickclear`
     * Resets all features to their default values.
+* `/togglefeature destroy`
+    * Resets all features without setting them to their default values, will cause errors.
 * `/rl`
     * Reloads everything.
 
